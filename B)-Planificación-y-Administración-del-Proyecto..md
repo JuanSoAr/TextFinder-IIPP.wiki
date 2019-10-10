@@ -36,7 +36,7 @@ b. Implementar un función que me permita guardar la carpeta con dichos archivos
 
 ### Historia de usuario 3:
 ```
-a)Se debe implementar una interfaz gráfica la cual me permita seleccionar archivos o carpetas especificas las cuales serán guardadas en mi aplicación
+a)Añadir en la interfaz gráfica un función la cual me permita seleccionar archivos o carpetas especificas las cuales serán guardadas en mi aplicación
 ```
 
 ### Historia de usuario 4:
@@ -53,7 +53,7 @@ b)Implementar un algoritmo que me permita borrar una carpeta en especifico de la
 
 ### Historia de usuario 6:
 ```
-a)Se debe implementar una interfaz gráfica la cual me permita seleccionar archivos o carpetas especificas las cuales será eliminadas en mi aplicación
+a)Se debe agregar en interfaz gráfica una función  la cual me permita seleccionar archivos o carpetas especificas las cuales será eliminadas en mi aplicación
 ```
 
 ### Historia de usuario 7:
@@ -61,9 +61,48 @@ a)Se debe implementar una interfaz gráfica la cual me permita seleccionar archi
 a)Implementar un árbol binario de búsqueda que me permita encontrar una palabra especifica dentro de mis archivos
 ```
 
+### Historia de usuario 8:
+```
+a)Implementar un árbol binario de búsqueda que me permita encontrar una palabra especifica dentro de los archivos de mi carpeta
+```
 
+### Historia de usuario 9:
+```
+a)Agregar en la interfaz una función que me permita añadir una palabra.
+b)Agregar en la interfaz una función que me permita añadir una frase.
+c)Agregar en la interfaz una función que me permita empezar a buscar la palabra o frase
+```
 
+### Historia de usuario 10:
+```
+a)Implementar un algoritmo que me permita acceder al archivo 
+b)Implementar un método que muestre en que parte del archivo se encuentra dicha palabra o frase 
+```
 
+### Historia de usuario 11:
+```
+a)Implementar un meotodo que me permita subrayar una palabra
+b)Aplicar dicho metodo para subrayar mi palabra o frase
+```
+### Historia de usuario 12:
+```
+a)Implemetar el metodo de ordenamiento conocido(bubblessort) para ordenar por fecha de creacion 
+```
 
+### Historia de usuario 13:
+```
+a)Implemetar el metodo de ordenamiento conocido(Quicksort) para ordenar por nombre 
+```
 
-
+### Historia de usuario 14:
+```
+a)Implemetar el metodo de ordenamiento conocido(radixsort) para ordenar por tamaño(bytes)
+```
+### Historia de usuario 15:
+```
+a)Añadir en la interfaz gráfica un función la cual me permita seleccionar ordenar mi archivos por nombre,fecha,tamaño
+```
+***
+<p align="center">
+<img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
+</p>
