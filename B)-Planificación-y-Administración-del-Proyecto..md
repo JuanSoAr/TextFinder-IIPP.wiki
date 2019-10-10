@@ -7,7 +7,7 @@
 | 2 |Yo como usuario deseo agregar carpetas con documentos a la biblioteca.|
 | 3 |Yo como usuario deseo tener una interfaz con la cual interactuar para agregar carpetas o documentos.|
 | 4 |Yo como usuario deseo eliminar carpetas de la biblioteca.|
-| 5 |Yo como usuario deseo eliminar archivos individuales de las carpetas.|
+| 5 |Yo como usuario deseo eliminar archivos individuales de la biblioteca.|
 | 6 |Yo como usuario deseo tener una interfaz con la cual interactuar para eliminar carpetas o documentos.|
 | 7 |Yo como usuario deseo buscar un archivo por medio de una palabra dentro de este.|
 | 8 | Yo como usuario deseo buscar un archivo por medio de una frase dentro de este. |
@@ -102,6 +102,10 @@ a)Implemetar el metodo de ordenamiento conocido(radixsort) para ordenar por tama
 ```
 a)Añadir en la interfaz gráfica un función la cual me permita seleccionar ordenar mi archivos por nombre,fecha,tamaño
 ```
+<p align="center">
+<img src="https://res.cloudinary.com/dfnxcoxdc/image/upload/v1570749010/Captura_yqa8u0.png" width="600"/>
+</p>
+
 ***
 <p align="center">
 <img src="https://res.cloudinary.com/dfionqbqe/image/upload/v1554439121/Tec%20logo.png" width="200"/>
